@@ -1,0 +1,15 @@
+# twist_mux_config.yaml
+twist_mux:
+  ros__parameters:
+    # ตั้งค่าให้ Output เป็น TwistStamped เพื่อให้ Gazebo Harmonic ใช้งานได้
+    use_stamped: true
+    
+    topics:
+      keyboard:
+        topic:   "/cmd_vel" # ชื่อ Topic มาตรฐานจาก teleop_twist_keyboard
+        timeout: 0.5
+        priority: 100
+      navigation:
+        topic:   "/cmd_vel_nav" # ชื่อ Topic มาตรฐานจาก teleop_twist_keyboard
+        timeout: 0.5
+        priority: 20
